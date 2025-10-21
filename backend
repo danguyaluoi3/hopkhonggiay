@@ -1,0 +1,12 @@
+backend/
+├── middleware/
+│   └── auth.js
+├── routes/
+│   ├── archive.js
+│   ├── auth.js
+│   ├── documents.js
+│   ├── meetings.js
+│   ├── users.js
+│   └── votes.js
+├── index.js
+└── package.json
